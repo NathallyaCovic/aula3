@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Planejamento de Viagem</h1>
+
+    <form action="#" method="post">
+
+     
+        <fieldset>
+            <legend>Destino</legend>
+            
+            <label for="pais">País:</label><br>
+            <input type="text" id="pais" name="pais" placeholder="Digite o país"><br><br>
+
+            <label for="cidade">Cidade:</label><br>
+            <input type="text" id="cidade" name="cidade" placeholder="Digite a cidade"><br><br>
+
+            <label for="dataIda">Data de Ida:</label><br>
+            <input type="date" id="dataIda" name="dataIda"><br><br>
+
+            <label for="dataVolta">Data de Volta:</label><br>
+            <input type="date" id="dataVolta" name="dataVolta"><br><br>
+        </fieldset>
+
+       
+        <fieldset>
+            <legend>Preferências de Viagem</legend>
+
+            <label>Tipo de viagem:</label><br>
+            <input type="radio" name="tipoViagem" id="aventura" value="aventura">
+            <label for="aventura">Aventura</label>
+            <input type="radio" name="tipoViagem" id="cultural" value="cultural">
+            <label for="cultural">Cultural</label>
+            <input type="radio" name="tipoViagem" id="praia" value="praia">
+            <label for="praia">Praia</label><br><br>
+
+            <label>Atividades preferidas:</label><br>
+            <input type="checkbox" name="atividade" id="trilhas" value="trilhas">
+            <label for="trilhas">Trilhas</label>
+            <input type="checkbox" name="atividade" id="museus" value="museus">
+            <label for="museus">pontos turisticos</label>
+            <input type="checkbox" name="atividade" id="gastronomia" value="gastronomia">
+            <label for="gastronomia">Gastronomia</label>
+            <input type="checkbox" name="atividade" id="radical" value="racical">
+            <label for="radical">Auto risco</label>
+            <input type="checkbox" name="atividade" id="descanso" value="descanso">
+            <label for="descanso">Descanso</label><br><br>
+        </fieldset>
+
+       
+        <fieldset>
+            <legend>Transporte</legend>
+
+            <label for="aereo">Viajar de avião:</label>
+            <input type="checkbox" name="aereo" id="aereo"><br><br>
+
+            <label for="carro">Viajar de carro:</label>
+            <input type="checkbox" name="carro" id="carro"><br><br>
+
+            <label for="onibus">Viajar de ônibus:</label>
+            <input type="checkbox" name="onibus" id="onibus"><br><br>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Orçamento</legend>
+
+            <label for="valorEstimado">Valor estimado (R$):</label><br>
+            <input type="number" id="valorEstimado" name="valorEstimado" placeholder="Ex: 2000" min="0"><br><br>
+
+            <label for="arquivo">Anexar planilha de gastos:</label><br>
+            <input type="file" id="arquivo" name="arquivo"><br><br>
+        </fieldset>
+
+
+        <button type="">Salvar Planejamento</button>
+        <button type="reset">Limpar Campos</button>
+
+    </form>
+</body>
+</html>
